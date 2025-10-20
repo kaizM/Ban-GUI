@@ -1,0 +1,36 @@
+========================================
+  HOW TO OPEN THE APPLICATION
+========================================
+
+ON YOUR WINDOWS PC:
+-------------------
+
+1. Download all files to a folder on your PC
+
+2. Find this file in the folder:
+   
+   📄 START_SURVEILLANCE.bat
+   
+3. DOUBLE-CLICK on START_SURVEILLANCE.bat
+
+4. A window will open with the surveillance interface
+
+5. Click the green "▶ START SURVEILLANCE" button
+
+That's it! The desktop application will launch.
+
+========================================
+
+WHAT HAPPENS:
+- The .bat file installs Python libraries
+- Opens the graphical desktop window
+- You control everything with buttons
+- No web browser needed!
+
+IMPORTANT FILES:
+✅ START_SURVEILLANCE.bat  ← CLICK THIS ONE!
+✅ config.py               ← Edit camera URLs here first
+✅ surveillance_gui.py     ← The main desktop app
+✅ INSTALL_WINDOWS.md      ← Full setup instructions
+
+========================================

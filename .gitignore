@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.pythonlibs/
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.db-journal
+surveillance.db
+
+# AI Models (downloaded on first run)
+.insightface/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Replit
+.replit
+replit.nix
+.config/
+.upm/
+.cache/
+uv.lock
+pyproject.toml
+
+# Logs
+*.log
+/tmp/
+
+# Test files
+test_*.py
+*_test.py
