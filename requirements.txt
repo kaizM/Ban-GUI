@@ -1,15 +1,8 @@
 # Core
 numpy==1.26.4
-opencv-python==4.8.0.76
-# If you never use cv2.imshow windows, switch to headless version below:
-# opencv-python-headless==4.8.0.76
-
-# AI modules
-insightface==0.7.3
-onnxruntime==1.17.0
-easyocr==1.6.2
-pillow==9.5.0
+opencv-python-headless==4.8.0.74
 
 # Utils
+pillow
 requests>=2.31.0
 prettytable>=3.8.0
